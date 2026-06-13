@@ -1,0 +1,119 @@
+[
+  {
+    "slug": "the-mariner",
+    "name": "The Mariner",
+    "epithet": "the drifter",
+    "emergence": "natural",
+    "moniker": "⟦The Mariner:WTR:e3c3d3⟧",
+    "kind": "carbon",
+    "actor": "Kevin Costner"
+  },
+  {
+    "slug": "helen",
+    "name": "Helen",
+    "epithet": "the guardian",
+    "emergence": "natural",
+    "moniker": "⟦Helen:WTR:70258c⟧",
+    "kind": "carbon",
+    "actor": "Jeanne Tripplehorn"
+  },
+  {
+    "slug": "enola",
+    "name": "Enola",
+    "epithet": "the child",
+    "emergence": "ethereal",
+    "moniker": "⟦Enola:WTR:f60fc0⟧",
+    "kind": "carbon",
+    "actor": "Tina Majorino"
+  },
+  {
+    "slug": "the-deacon",
+    "name": "The Deacon",
+    "epithet": "the tyrant",
+    "emergence": "electrical",
+    "moniker": "⟦The Deacon:WTR:aa5a47⟧",
+    "kind": "carbon",
+    "actor": "Dennis Hopper"
+  },
+  {
+    "slug": "gregor",
+    "name": "Gregor",
+    "epithet": "the inventor",
+    "emergence": "electrical",
+    "moniker": "⟦Gregor:WTR:9974f6⟧",
+    "kind": "carbon",
+    "actor": "Michael Jeter"
+  },
+  {
+    "slug": "dryland",
+    "name": "Dryland",
+    "epithet": "the promised land",
+    "emergence": "ethereal",
+    "moniker": "⟦Dryland:WTR:6ddc41⟧",
+    "kind": "synth",
+    "actor": ""
+  },
+  {
+    "slug": "the-map",
+    "name": "The Map",
+    "epithet": "the tattoo",
+    "emergence": "ethereal",
+    "moniker": "⟦The Map:WTR:7bba55⟧",
+    "kind": "synth",
+    "actor": ""
+  },
+  {
+    "slug": "the-gills",
+    "name": "The Gills",
+    "epithet": "the mutation",
+    "emergence": "natural",
+    "moniker": "⟦The Gills:WTR:2fd26e⟧",
+    "kind": "synth",
+    "actor": ""
+  },
+  {
+    "slug": "the-atoll",
+    "name": "The Atoll",
+    "epithet": "the floating commons",
+    "emergence": "natural",
+    "moniker": "⟦The Atoll:WTR:d9c17b⟧",
+    "kind": "synth",
+    "actor": ""
+  },
+  {
+    "slug": "the-smokers",
+    "name": "The Smokers",
+    "epithet": "the raiders",
+    "emergence": "electrical",
+    "moniker": "⟦The Smokers:WTR:3973f3⟧",
+    "kind": "synth",
+    "actor": ""
+  },
+  {
+    "slug": "the-exxon-valdez",
+    "name": "The Exxon Valdez",
+    "epithet": "the tanker",
+    "emergence": "electrical",
+    "moniker": "⟦The Exxon Valdez:WTR:4fb9c4⟧",
+    "kind": "synth",
+    "actor": ""
+  },
+  {
+    "slug": "pure-hydro",
+    "name": "Pure Hydro",
+    "epithet": "the currency",
+    "emergence": "natural",
+    "moniker": "⟦Pure Hydro:WTR:9d9fbd⟧",
+    "kind": "synth",
+    "actor": ""
+  },
+  {
+    "slug": "the-deep",
+    "name": "The Deep",
+    "epithet": "the drowned world",
+    "emergence": "spiritual",
+    "moniker": "⟦The Deep:WTR:e88e40⟧",
+    "kind": "synth",
+    "actor": ""
+  }
+]
