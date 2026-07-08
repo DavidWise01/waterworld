@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 682
+slug  : waterworld
+seal  : eb8ee4b17b35f798c96488d5f68731c41b673e84539ceb347720a90474b60fe8
+prev  : bcf1d3e4ddedf502165ab710595d2d988e9ec84141b5195cdd55349575b32d1b
+link  : 1cc25f619a46a5be05cf7fbd26d6ba1a20b63e1280ea11f2e8d53cae46b8935e
+head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
